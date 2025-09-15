@@ -1,0 +1,4 @@
+project_id = "lepwgispjsqaagudxadb"
+
+[functions.send-appointment-email]
+verify_jwt = false

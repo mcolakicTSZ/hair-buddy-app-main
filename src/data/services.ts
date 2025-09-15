@@ -1,0 +1,107 @@
+import { Service } from '@/types/booking';
+
+export const services: Service[] = [
+  // Kosa
+  {
+    id: '1',
+    name: 'Šišanje',
+    description: 'Profesionalno šišanje sa savjetovanjem o stilu',
+    duration: 30,
+    price: 20,
+    category: 'Kosa',
+    popular: true,
+  },
+  {
+    id: '2',
+    name: 'Pranje i feniranje',
+    description: 'Pranje kose sa masažom i profesionalno feniranje',
+    duration: 45,
+    price: 25,
+    category: 'Kosa',
+  },
+  {
+    id: '3',
+    name: 'Bojenje kose',
+    description: 'Bojenje cijele kose profesionalnim bojama',
+    duration: 120,
+    price: 60,
+    category: 'Kosa',
+    popular: true,
+  },
+  {
+    id: '4',
+    name: 'Pramenovi',
+    description: 'Moderne tehnike pramenova',
+    duration: 150,
+    price: 80,
+    category: 'Kosa',
+  },
+  {
+    id: '5',
+    name: 'Balayage',
+    description: 'Prirodni preljev boja za moderan izgled',
+    duration: 180,
+    price: 120,
+    category: 'Kosa',
+    popular: true,
+  },
+  {
+    id: '6',
+    name: 'Keratin tretman',
+    description: 'Dubinska njega i obnova kose',
+    duration: 90,
+    price: 70,
+    category: 'Tretmani',
+  },
+  // Brada i brkovi
+  {
+    id: '7',
+    name: 'Šišanje brade',
+    description: 'Oblikovanje i šišanje brade',
+    duration: 20,
+    price: 15,
+    category: 'Brada',
+  },
+  {
+    id: '8',
+    name: 'Brijanje',
+    description: 'Tradicionalno brijanje sa toplim ručnikom',
+    duration: 30,
+    price: 18,
+    category: 'Brada',
+  },
+  // Tretmani
+  {
+    id: '9',
+    name: 'Olaplex tretman',
+    description: 'Rekonstrukcija oštećene kose',
+    duration: 60,
+    price: 50,
+    category: 'Tretmani',
+  },
+  {
+    id: '10',
+    name: 'Botox za kosu',
+    description: 'Dubinska hidratacija i zaglađivanje',
+    duration: 90,
+    price: 90,
+    category: 'Tretmani',
+  },
+  // Svečane frizure
+  {
+    id: '11',
+    name: 'Svečana frizura',
+    description: 'Elegantna frizura za posebne prilike',
+    duration: 60,
+    price: 45,
+    category: 'Svečano',
+  },
+  {
+    id: '12',
+    name: 'Vjenčanica frizura',
+    description: 'Profesionalna frizura za vjenčanje sa probom',
+    duration: 90,
+    price: 100,
+    category: 'Svečano',
+  },
+];
